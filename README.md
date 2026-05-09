@@ -2,6 +2,7 @@
 
 A complete Face Recognition System with a FastAPI backend and MongoDB logging. 
 
+A real-time face recognition and attendance management system using AdaFace embeddings and ArcFace (Buffalo Large) for highly accurate face detection and identification. Implemented FAISS-based vector similarity search for fast and efficient face matching across large datasets. Built a mask-aware recognition pipeline by fine-tuning MobileNetV2, enabling reliable identification even when faces are partially covered. Designed an automated attendance logging system integrated with MongoDB to store recognized user data with timestamps. Integrated CCTV and live video stream support for continuous monitoring and real-time attendance tracking.
 
 
 ## Project Structure
